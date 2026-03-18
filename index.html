@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoNaTech Campaign | Moses Mwai Wambui</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Reset & Base */
+        * { margin:0; padding:0; box-sizing:border-box; font-family: 'Roboto', sans-serif; }
+        html { scroll-behavior: smooth; }
+        body { line-height:1.6; color:#333; }
+        a { text-decoration:none; color: inherit; }
+
+        /* Navbar */
+        nav { position:fixed; width:100%; background:#0d3b66; color:white; padding:10px 20px; z-index:1000; display:flex; justify-content:space-between; align-items:center; }
+        nav ul { display:flex; list-style:none; }
+        nav ul li { margin:0 10px; }
+        nav ul li a { color:white; font-weight:700; }
+        nav .logo { font-weight:700; font-size:1.3rem; }
+
+        /* Sections */
+        section { padding:80px 20px; }
+        #hero { background:#faa307 url('myphoto.jpg') no-repeat center center/cover; color:white; text-align:center; padding:150px 20px; }
+        #hero h1 { font-size:2.5rem; margin-bottom:10px; }
+        #hero p { font-size:1.2rem; margin-bottom:20px; }
+        .btn { background:#0d3b66; color:white; padding:10px 20px; border:none; border-radius:5px; cursor:pointer; font-weight:700; transition:0.3s; }
+        .btn:hover { background:#faa307; }
+
+        #about, #achievements, #manifesto, #volunteer, #donate, #contact { max-width:1000px; margin:0 auto; }
+        h2 { font-size:2rem; margin-bottom:20px; color:#0d3b66; text-align:center; }
+
+        /* About */
+        #about p { text-align:center; max-width:700px; margin:0 auto; font-size:1.1rem; }
+
+        /* Achievements */
+        .achievements-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:20px; margin-top:30px; }
+        .achievement { background:#f4f4f4; padding:20px; text-align:center; border-radius:10px; }
+        .achievement h3 { font-size:1.5rem; color:#faa307; margin-bottom:10px; }
+
+        /* Manifesto */
+        .manifesto-list { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; margin-top:30px; }
+        .pillar { background:#f4f4f4; padding:20px; border-radius:10px; }
+        .pillar h3 { color:#faa307; margin-bottom:10px; }
+
+        /* Forms */
+        form { display:flex; flex-direction:column; max-width:500px; margin:0 auto; gap:15px; }
+        input, textarea { padding:10px; border:1px solid #ccc; border-radius:5px; width:100%; }
+        textarea { resize:none; height:100px; }
+
+        /* Donate */
+        .donate-info { text-align:center; font-size:1.1rem; margin-top:20px; }
+        .mpesa { background:#0d3b66; color:white; padding:15px; border-radius:5px; margin-top:10px; font-weight:700; }
+
+        /* Contact */
+        #contact p { text-align:center; font-size:1.2rem; margin-top:10px; }
+
+        /* Footer */
+        footer { background:#0d3b66; color:white; text-align:center; padding:20px; margin-top:50px; }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">MoNaTech</div>
+        <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+            <li><a href="#manifesto">Manifesto</a></li>
+            <li><a href="#volunteer">Volunteer</a></li>
+            <li><a href="#donate">Donate</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero -->
+    <section id="hero">
+        <h1>Moses Mwai Wambui</h1>
+        <p>MP Candidate – Bahati North Constituency</p>
+        <p>Innovation • Integrity • Opportunity</p>
+        <a href="#volunteer" class="btn">Volunteer</a>
+        <a href="#donate" class="btn" style="margin-left:10px;">Donate</a>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+        <h2>About Moses Mwai</h2>
+        <p>Moses Mwai Wambui is a visionary leader committed to transforming Bahati North through technology, education, and youth empowerment. His dedication to research and integrity makes him the ideal candidate to drive positive change in our community.</p>
+    </section>
+
+    <!-- Achievements -->
+    <section id="achievements">
+        <h2>Achievements</h2>
+        <div class="achievements-grid">
+            <div class="achievement">
+                <h3>100+</h3>
+                <p>Youth Trained in Tech Skills</p>
+            </div>
+            <div class="achievement">
+                <h3>50+</h3>
+                <p>Community Projects Completed</p>
+            </div>
+            <div class="achievement">
+                <h3>10+</h3>
+                <p>Years of Research & Innovation</p>
+            </div>
+            <div class="achievement">
+                <h3>200+</h3>
+                <p>Volunteers Engaged</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Manifesto -->
+    <section id="manifesto">
+        <h2>Manifesto</h2>
+        <div class="manifesto-list">
+            <div class="pillar">
+                <h3>Technology & Innovation</h3>
+                <p>Promote digital solutions and tech-driven community development.</p>
+            </div>
+            <div class="pillar">
+                <h3>Youth Empowerment</h3>
+                <p>Create programs to equip young people with skills and opportunities.</p>
+            </div>
+            <div class="pillar">
+                <h3>Education & Skills</h3>
+                <p>Support education initiatives and vocational training for all.</p>
+            </div>
+            <div class="pillar">
+                <h3>Digital Economy</h3>
+                <p>Encourage entrepreneurship and access to online markets.</p>
+            </div>
+            <div class="pillar">
+                <h3>Transparency in Leadership</h3>
+                <p>Ensure accountability and open communication with constituents.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Volunteer -->
+    <section id="volunteer">
+        <h2>Volunteer</h2>
+        <form>
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email" required>
+            <input type="tel" placeholder="Phone Number" required>
+            <input type="text" placeholder="Area / Ward" required>
+            <button type="submit" class="btn">Sign Up</button>
+        </form>
+    </section>
+
+    <!-- Donate -->
+    <section id="donate">
+        <h2>Donate via M-Pesa</h2>
+        <p class="donate-info">Support MoNaTech – every contribution counts. Use the following M-Pesa shortcode:</p>
+        <p class="mpesa">Paybill: 123456 | Account: Your Name</p>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>WhatsApp: <a href="https://wa.me/254743327346" target="_blank">0743327346</a></p>
+        <p>Email: monatech.campaign@example.com</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2026 MoNaTech Political Movement | Bahati North Constituency
+    </footer>
+
+</body>
+</html>
